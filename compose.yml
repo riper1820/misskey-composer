@@ -56,7 +56,7 @@ services:
 
   redis:
     restart: always
-    image: redis:8.12.0-trixie
+    image: redis:8.12.1-trixie
     networks:
       - internal_network
     volumes:
